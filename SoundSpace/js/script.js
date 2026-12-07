@@ -35,13 +35,13 @@
             oneColor.classList.add("is-active-color")
             if (event.target.id === "color-black") {
                 selectedColor.textContent = "Černá"
-                productImage.src = "file:///C:/Users/DZCP2TJ/Desktop/DK/SoundSpace/assets/images/headphones_black.svg"
+                productImage.src = "assets/images/headphones_black.svg"
             } else if(event.target.id === "color-beige") {
                 selectedColor.textContent = "Béžová"
-                productImage.src = "file:///C:/Users/DZCP2TJ/Desktop/DK/SoundSpace/assets/images/headphones_beige.svg"
-            } else {
+                productImage.src = "assets/images/headphones_beige.svg"
+            } else if(event.target.id === "color-green") {
                 selectedColor.textContent = "Zelená"
-                productImage.src = "file:///C:/Users/DZCP2TJ/Desktop/DK/SoundSpace/assets/images/headphones_green.svg"
+                productImage.src = "assets/images/headphones_green.svg"
             }
         })
     })

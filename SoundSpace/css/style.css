@@ -91,7 +91,7 @@ hr {
 }
 
 .product-info-status p {
-    color: var(--success-color);
+    color: var(--success-color) !important; 
 }
 
 .product-status-green {
@@ -215,6 +215,36 @@ hr {
 }
 
 /* Responzive */
-@media (width <= 767px) {
-    
+@media (width <= 400px) {
+    body {
+        max-width: 390px;
+    }
+
+    .device-switch{
+        display: none;
+    }
+
+    .product-detail-card {
+        width: 390px;
+        display: block;
+    }
+
+    #product-photo-img {
+        width: fit-content;
+        background-color: var(--background-color-muted);
+        border-radius: 16px;
+    }
+
+    .action-buttons > *:not(:nth-child(3)) {
+        display: none;
+    }
+
+    .product-info {
+        padding: 0 16px;
+    }
+
+    .soundSpace-footer{
+        margin: 0px;
+        width: 100%;
+    }
 }
