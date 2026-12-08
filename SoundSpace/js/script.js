@@ -1,10 +1,7 @@
 //=== DOM ELEMENTS ===//
-
-    /* device buttons */
-    const deviceSwitcher = document.querySelectorAll(".device-switch-button")
-
     /*color selector */
-    const colorSelector = document.querySelectorAll(".color-select-button")
+    const colorContainer = document.querySelector(".color-select-buttons")
+    const colorSelector = [...document.querySelectorAll(".color-select-button")]
     const selectedColor = document.getElementById("selected-color")
     const productImage = document.getElementById("product-photo-img")
 
@@ -12,38 +9,25 @@
     const cartButton = document.getElementById("add-to-cart")
 
 //=== BUTTONS ACTIVITIES ===//
-
-    /* device switcher */
-        /*active device */
-        deviceSwitcher.forEach( (oneLink) => {
-            oneLink.addEventListener("click", () => {
-                deviceSwitcher.forEach( (oneLink) => {
-                    oneLink.classList.remove("device-switch-active")
-                })
-
-                oneLink.classList.add("device-switch-active")
-            })
-        })
-
     /* color selector */
-    colorSelector.forEach( (oneColor) => {
-        oneColor.addEventListener("click", event => {
-            colorSelector.forEach( (oneColor) => {
-                oneColor.classList.remove("is-active-color")
-            })
+    const changeColor = (button) => {
+        if (!button) {
+            return
+        }
+    
 
-            oneColor.classList.add("is-active-color")
-            if (event.target.id === "color-black") {
-                selectedColor.textContent = "Černá"
-                productImage.src = "assets/images/headphones_black.svg"
-            } else if(event.target.id === "color-beige") {
-                selectedColor.textContent = "Béžová"
-                productImage.src = "assets/images/headphones_beige.svg"
-            } else if(event.target.id === "color-green") {
-                selectedColor.textContent = "Zelená"
-                productImage.src = "assets/images/headphones_green.svg"
-            }
-        })
+    colorSelector.forEach( (oneColor) => {
+        oneColor.classList.remove("is-active-color")
+    })
+
+    button.classList.add("is-active-color")
+    selectedColor.textContent = button.dataset.color
+    productImage.src = button.dataset.image
+    }
+
+    colorContainer.addEventListener("click", (event) => {
+        const button = event.target.closest(".color-select-button")
+        changeColor(button)
     })
 
     /* cart button text change */
@@ -52,4 +36,6 @@
         setTimeout(() => {
             cartButton.textContent = "Přidat do košíku"
         }, 1500)
+
+        clearTimeout()
     })
