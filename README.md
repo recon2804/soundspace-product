@@ -13,7 +13,7 @@ Jedná se o první tiket s jednoduchým webem a kartou produktu simulující fik
 - Vanilla JavScript ES6+
 
 ## Jak projekt spustit
-1. Naklonujte repozitář:
+1. Naklonujte repozitář:https://github.com/recon2804/soundspace-product.git
 2. Otevřete soubor index.html v prohlížeči / přes Live Server ve VS code
 
 ##Struktura projektu
