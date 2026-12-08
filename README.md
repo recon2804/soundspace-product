@@ -1,4 +1,4 @@
-#SoundSpace interactive webPage
+# SoundSpace interactive webPage
 
 Tento web je součástí projektu simulujícího IT firmu, která tvoří aplikace, weby, systémy... 
 Jedná se o první tiket s jednoduchým webem a kartou produktu simulující fiktivní firmu SoundSpace
@@ -16,14 +16,14 @@ Jedná se o první tiket s jednoduchým webem a kartou produktu simulující fik
 1. Naklonujte repozitář:https://github.com/recon2804/soundspace-product.git
 2. Otevřete soubor index.html v prohlížeči / přes Live Server ve VS code
 
-##Struktura projektu
-``|--assets/
-  |    |__images/
-  |-- index.html
-  |--css/
-  |   |__style.css
-  |--js/
-  |   |__javascript/
+## Struktura projektu
+```|--assets/
+   |    |__images/
+   |-- index.html
+   |--css/
+   |   |__style.css
+   |--js/
+   |   |__javascript/
 
-  ##Autor
+  ## Autor
   -**David Kalny**- [GitHub](https://github.com/recon2804/)
