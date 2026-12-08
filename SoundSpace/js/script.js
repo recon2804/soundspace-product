@@ -32,10 +32,12 @@
 
     /* cart button text change */
     cartButton.addEventListener("click", () => {
+        cartButton.disabled = true
         cartButton.textContent = "✓ Přidáno do košíku"
+        
         setTimeout(() => {
             cartButton.textContent = "Přidat do košíku"
+            cartButton.disabled = false
         }, 1500)
 
-        clearTimeout()
     })
